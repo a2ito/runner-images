@@ -26,7 +26,7 @@
 # multi-arch index, so the arm64 override above still works. The tag is the
 # .NET version, which the runner does not use -- it ships its own .NET; the
 # base only supplies the libraries (ICU, OpenSSL) and Ubuntu 24.04.
-ARG BASE=mcr.microsoft.com/dotnet/runtime-deps:10.0-noble@sha256:62028293921f5bd6db3d9f9119cd29cd926dfd3c2336da23b09f425e40c3c832
+ARG BASE=mcr.microsoft.com/dotnet/runtime-deps:10.0-noble@sha256:e6702e45635272155c2aa35568bcbdb975595c0afa73e2656a973d0a87703282
 
 FROM ${BASE} AS fetch
 ARG RUNNER_VERSION=2.337.0
