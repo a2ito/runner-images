@@ -16,7 +16,7 @@
 ARG RUNNER_IMAGE
 
 # Same base and digest as images/runner (see there); only used to download.
-FROM mcr.microsoft.com/dotnet/runtime-deps:10.0-noble@sha256:29940fa004965aebb98cf9629ecc139be9115c9469601111ed0a7830cb61b3d0 AS fetch
+FROM mcr.microsoft.com/dotnet/runtime-deps:10.0-noble@sha256:b1a0b1e8116082810ca5962a25a5fbbbc5c1254562305454f6747122dbf25545 AS fetch
 # The defaults match the Flutter apps (hexspin, match3-flutter, ...): the SDK
 # levels are Flutter's defaults for FLUTTER_VERSION (flutter.compileSdkVersion
 # = 36, flutter.ndkVersion = 28.2.13676358). AGP 9.0 and 9.4 are in use, hence
